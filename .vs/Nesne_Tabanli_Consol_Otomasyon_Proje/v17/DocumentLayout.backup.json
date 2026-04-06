@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\emret\\OneDrive\\Masa\u00FCst\u00FC\\Nesne_Tabanli_Consol_Otomasyon_Proje\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76A23FC8-5492-4290-8A4B-37B4D1EDC9CD}|Nesne_Tabanli_Consol_Otomasyon_Proje\\Nesne_Tabanli_Consol_Otomasyon_Proje.csproj|c:\\users\\emret\\onedrive\\masa\u00FCst\u00FC\\nesne_tabanli_consol_otomasyon_proje\\nesne_tabanli_consol_otomasyon_proje\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76A23FC8-5492-4290-8A4B-37B4D1EDC9CD}|Nesne_Tabanli_Consol_Otomasyon_Proje\\Nesne_Tabanli_Consol_Otomasyon_Proje.csproj|solutionrelative:nesne_tabanli_consol_otomasyon_proje\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\emret\\OneDrive\\Masa\u00FCst\u00FC\\Nesne_Tabanli_Consol_Otomasyon_Proje\\Nesne_Tabanli_Consol_Otomasyon_Proje\\Program.cs",
+              "RelativeDocumentMoniker": "Nesne_Tabanli_Consol_Otomasyon_Proje\\Program.cs",
+              "ToolTip": "C:\\Users\\emret\\OneDrive\\Masa\u00FCst\u00FC\\Nesne_Tabanli_Consol_Otomasyon_Proje\\Nesne_Tabanli_Consol_Otomasyon_Proje\\Program.cs",
+              "RelativeToolTip": "Nesne_Tabanli_Consol_Otomasyon_Proje\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T16:07:54.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
